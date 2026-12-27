@@ -1,14 +1,14 @@
 <p align="center">
-  <img width="100%" alt="Hi, I'm Aybike Mutlu!" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:18234F,45:6645A7,78:AD498C,100:F08A9B&amp;height=195&amp;section=header&amp;text=Hi%2C%20I%27m%20Aybike%20Mutlu%21&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;animation=fadeIn" />
+  <img width="100%" src="./assets/tokyo.png" alt="Hi, I'm Aybike! A pixel art view of Tokyo Tower at dusk from my desk." />
 </p>
 
 <p align="center">
-  <strong>Computer Science with Artificial Intelligence · University of Sussex</strong>
+  <strong>Aybike Mutlu · Computer Science with Artificial Intelligence</strong><br />
+  University of Sussex<br />
+  <em>Currently spending my year abroad at Waseda University in Tokyo, Japan.</em>
 </p>
 
-<p align="center">
-  🌸 <em>Currently spending my year abroad at Waseda University in Tokyo, Japan.</em>
-</p>
+<p align="center"><img src="./assets/sakura.svg" width="360" alt="" /></p>
 
 ## 🌸 What I'm working on in Tokyo
 
@@ -36,7 +36,7 @@ Imagine looking at your sleep, exercise and body composition records after sever
 
 </details>
 
-## ⚙️ [Distributed Job Runner](https://github.com/aybikemutlu/distributed-job-runner)
+## 💻 [Distributed Job Runner](https://github.com/aybikemutlu/distributed-job-runner)
 
 **My first full-stack project · Software Engineering Internship at S4E**
 
@@ -51,17 +51,17 @@ My first backend task was to save how many URLs a crawler found. Later, I built 
 
 </details>
 
-## 🧰 Tools I've used
+## 🎨 Tools I've used
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-4E4493?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-6D4398?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-83418D?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-A03576?style=for-the-badge&amp;logo=react&amp;logoColor=white" /><br />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-245B77?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-374D87?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" />
-  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-58428D?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-78428E?style=for-the-badge&amp;logo=docker&amp;logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-D5CCFF?style=for-the-badge&amp;logo=python&amp;logoColor=33284F" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-E5CBFE?style=for-the-badge&amp;logo=openjdk&amp;logoColor=33284F" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-F2CAEB?style=for-the-badge&amp;logo=typescript&amp;logoColor=33284F" />
+  <img alt="React" src="https://img.shields.io/badge/React-FFD1DF?style=for-the-badge&amp;logo=react&amp;logoColor=33284F" /><br />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-BDE3EF?style=for-the-badge&amp;logo=fastapi&amp;logoColor=33284F" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-CDDBFF?style=for-the-badge&amp;logo=postgresql&amp;logoColor=33284F" />
+  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-D5CCFF?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=33284F" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-E5CBFE?style=for-the-badge&amp;logo=docker&amp;logoColor=33284F" />
 </p>
 
 ## 💜 Beyond coding
@@ -70,4 +70,4 @@ At Sussex, I've been an International Student Ambassador and Vice President of t
 
 If you'd like to talk about projects, studying abroad or life in Tokyo, let's [connect on LinkedIn](https://www.linkedin.com/in/aybike-mutlu-387213245/).
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:18234F,45:6645A7,78:AD498C,100:F08A9B&amp;height=90&amp;section=footer" />
+<p align="center"><img src="./assets/sakura.svg" width="360" alt="" /></p>
