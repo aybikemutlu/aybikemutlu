@@ -3,17 +3,11 @@
 </p>
 
 <p align="center">
-  <strong>Computer Science with Artificial Intelligence · University of Sussex</strong><br />
-  🌸 Currently spending my year abroad at Waseda University in Tokyo
+  <strong>Computer Science with Artificial Intelligence · University of Sussex</strong>
 </p>
 
 <p align="center">
-  <img width="520" alt="From Brighton to Tokyo · Exploring applied AI and full-stack development" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=2800&amp;pause=1700&amp;color=B55693&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=40&amp;lines=From+Brighton+to+Tokyo;Exploring+applied+AI;Building+full-stack+applications" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/aybike-mutlu-387213245/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-6D4398?style=for-the-badge&amp;labelColor=282853" /></a>
-  <a href="https://github.com/aybikemutlu/distributed-job-runner"><img alt="Explore my code on GitHub" src="https://img.shields.io/badge/GitHub-Explore%20my%20code-A03576?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=282853" /></a>
+  🌸 <em>Currently spending my year abroad at Waseda University in Tokyo, Japan.</em>
 </p>
 
 ## 🌸 What I'm working on in Tokyo
@@ -74,6 +68,6 @@ My first backend task was to save how many URLs a crawler found. Later, I built 
 
 At Sussex, I've been an International Student Ambassador and Vice President of the Women in Business & Finance Society. I was also a runner-up in the Adobe × EDI Challenge in 2025.
 
-If you're working on a tool that makes it easier to live or study in another language, I'd love to [hear about it on LinkedIn](https://www.linkedin.com/in/aybike-mutlu-387213245/).
+If you'd like to talk about projects, studying abroad or life in Tokyo, let's [connect on LinkedIn](https://www.linkedin.com/in/aybike-mutlu-387213245/).
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:18234F,45:6645A7,78:AD498C,100:F08A9B&amp;height=90&amp;section=footer" />
