@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 36" width="728" height="36" role="img" aria-labelledby="title">
+  <title id="title">Currently spending my year abroad at Waseda University in Tokyo, Japan.</title>
+  <style>
+    text {fill:#a74082}
+    .caret {fill:#c14e90}
+    @media (prefers-color-scheme:dark) {text {fill:#f7b6dc} .caret {fill:#ff94c8}}
+    @media (prefers-reduced-motion:no-preference) {
+      .line {animation: type 4.2s steps(71,end) .3s both}
+      .caret {animation: move 4.2s steps(71,end) .3s both, blink .85s step-end 4.5s infinite}
+    }
+    @keyframes type {from {clip-path:inset(0 724px 0 0)} to {clip-path:inset(0 14px 0 0)}}
+    @keyframes move {from {transform:translateX(-710px)} to {transform:translateX(0)}}
+    @keyframes blink {50% {opacity:0}}
+  </style>
+  <g class="line"><text x="4" y="24" font-family="Menlo,Consolas,monospace" font-size="16" textLength="710" lengthAdjust="spacingAndGlyphs">Currently spending my year abroad at Waseda University in Tokyo, Japan.</text></g>
+  <rect class="caret" x="715" y="9" width="2" height="18" rx="1"/>
+</svg>

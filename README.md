@@ -5,7 +5,7 @@
 <p align="center">
   <strong>Aybike Mutlu · Computer Science with Artificial Intelligence</strong><br />
   University of Sussex<br />
-  <em>Currently spending my year abroad at Waseda University in Tokyo, Japan.</em>
+  <img src="./assets/year-abroad.svg" width="690" alt="Currently spending my year abroad at Waseda University in Tokyo, Japan." />
 </p>
 
 <p align="center"><img src="./assets/sakura.svg" width="360" alt="" /></p>
