@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/tokyo.png" alt="Hi, I'm Aybike! A pixel art view of Tokyo Tower at dusk from my desk." />
+  <img width="100%" src="./assets/tokyo.png?v=65de0cc" alt="Hi, I'm Aybike! A pixel art view of Tokyo Tower at dusk from my desk." />
 </p>
 
 <p align="center">
