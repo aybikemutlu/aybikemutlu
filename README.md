@@ -36,6 +36,14 @@ Imagine looking at your sleep, exercise and body composition records after sever
 
 </details>
 
+## 🐜 [Evolutionary Robot Adaptation](https://github.com/aybikemutlu/evolutionary-robot-adaptation)
+
+**University of Sussex · Evolutionary robotics · Coursework grade 93/100**
+
+Could a robot learn to walk again after losing part of a leg? I built a neural controller in Python and NumPy, shortened one leg of a simulated Ant in MuJoCo and ran 18 paired experiments. I expected more genetic diversity to help, but the more diverse populations gained less fitness on average.
+
+[Watch the Ant before and after damage](https://github.com/aybikemutlu/evolutionary-robot-adaptation#evolutionary-robot-adaptation) · [Read my research report](https://github.com/aybikemutlu/evolutionary-robot-adaptation/blob/main/report.pdf)
+
 ## 💻 [Distributed Job Runner](https://github.com/aybikemutlu/distributed-job-runner)
 
 **My first full-stack project · Software Engineering Internship at S4E**
