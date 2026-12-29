@@ -10,18 +10,42 @@
 
 <p align="center"><img src="./assets/sakura.svg" width="360" alt="" /></p>
 
-## 🌸 What I'm working on in Tokyo
+## 🐜 [Evolutionary Robot Adaptation](https://github.com/aybikemutlu/evolutionary-robot-adaptation)
 
-When I moved to Japan, I found myself taking screenshots just to translate a few lines of Japanese.
+**University of Sussex · Evolutionary robotics · Coursework grade 93/100**
 
-So I've been working on a **macOS translation overlay** with a teammate. The idea is to read the translation right where the original text appears, without switching apps.
+Could a robot learn to walk again after losing part of a leg? I built a neural controller in Python and NumPy, shortened one leg of a simulated Ant in MuJoCo and ran 18 paired experiments. I expected more genetic diversity to help, but the more diverse populations gained less fitness on average.
+
+[Watch the Ant before and after damage](https://github.com/aybikemutlu/evolutionary-robot-adaptation/blob/main/assets/ant-comparison.gif) · [Read my research report](https://github.com/aybikemutlu/evolutionary-robot-adaptation/blob/main/report.pdf)
+
+## 💻 [Distributed Job Runner](https://github.com/aybikemutlu/distributed-job-runner)
+
+**My first full-stack project · Software Engineering Internship at S4E**
+
+I built a React interface where you can submit a job, leave the page and come back to check the result. FastAPI returns a run ID, RabbitMQ queues the job and a Celery worker saves the result in PostgreSQL.
 
 <details>
-<summary><strong>What happens when I scroll?</strong></summary>
+<summary><strong>What did I learn from an empty table?</strong></summary>
 
-Getting the text on screen was only part of the problem. When I scrolled, the translation could stay behind or flicker as the same line was detected again. We've been experimenting with how to keep the text in place and make the font size more consistent.
+My first backend task was to save how many URLs a crawler found. Later, I built a table to show which URLs it found. That's when I realised I'd saved the count but had no rows to display. If I started again, I'd sketch the screen and write out the response I'd want from the API before deciding what to store.
+
+[See the architecture](https://github.com/aybikemutlu/distributed-job-runner#how-it-works)
 
 </details>
+
+## 🧠 Applied Machine Learning
+
+**University of Sussex · 85/100 overall for both tasks**
+
+In both projects, I wanted to know where my best model still made mistakes.
+
+### 👁️ [Facial Landmark Detection](https://github.com/aybikemutlu/facial-landmark-detection)
+
+I trained a **PyTorch CNN** and a **Ridge regression** model to locate five points on a face. Ridge had the lowest mean error (7.26 pixels), but the CNN did slightly better at the 90th percentile. [Seeing the predictions on tilted faces](https://github.com/aybikemutlu/facial-landmark-detection#where-did-the-model-get-it-right) helped me understand where Ridge struggled.
+
+### 💬 [Sentiment Analysis with Noisy Labels](https://github.com/aybikemutlu/sentiment-analysis-with-noisy-labels)
+
+My first clue that something was off was how many movie reviews started with `Subject:`. I filtered out email-like texts and compared three **scikit-learn** classifiers. Bernoulli Naive Bayes led on validation, but on longer reviews from NLTK it missed 615 of 1,000 positive reviews. TF-IDF and logistic regression reached **80.6% accuracy** on that dataset. [Compare the confusion matrices](https://github.com/aybikemutlu/sentiment-analysis-with-noisy-labels#what-happened-when-i-switched-datasets)
 
 ## 🛰️ SpaceMedical
 
@@ -36,26 +60,16 @@ Imagine looking at your sleep, exercise and body composition records after sever
 
 </details>
 
-## 🐜 [Evolutionary Robot Adaptation](https://github.com/aybikemutlu/evolutionary-robot-adaptation)
+## 🌸 What I'm working on in Tokyo
 
-**University of Sussex · Evolutionary robotics · Coursework grade 93/100**
+When I moved to Japan, I found myself taking screenshots just to translate a few lines of Japanese.
 
-Could a robot learn to walk again after losing part of a leg? I built a neural controller in Python and NumPy, shortened one leg of a simulated Ant in MuJoCo and ran 18 paired experiments. I expected more genetic diversity to help, but the more diverse populations gained less fitness on average.
-
-[Watch the Ant before and after damage](https://github.com/aybikemutlu/evolutionary-robot-adaptation#evolutionary-robot-adaptation) · [Read my research report](https://github.com/aybikemutlu/evolutionary-robot-adaptation/blob/main/report.pdf)
-
-## 💻 [Distributed Job Runner](https://github.com/aybikemutlu/distributed-job-runner)
-
-**My first full-stack project · Software Engineering Internship at S4E**
-
-I built a React interface where you can submit a job, leave the page and come back to check the result. FastAPI returns a run ID, RabbitMQ queues the job and a Celery worker saves the result in PostgreSQL.
+So I've been working on a **macOS translation overlay** with a teammate. The idea is to read the translation right where the original text appears, without switching apps.
 
 <details>
-<summary><strong>What did I learn from an empty table?</strong></summary>
+<summary><strong>What happens when I scroll?</strong></summary>
 
-My first backend task was to save how many URLs a crawler found. Later, I built a table to show which URLs it found. That's when I realised I'd saved the count but had no rows to display. If I started again, I'd sketch the screen and write out the response I'd want from the API before deciding what to store.
-
-[See the architecture](https://github.com/aybikemutlu/distributed-job-runner#how-it-works) · [Read about the limitations](https://github.com/aybikemutlu/distributed-job-runner#current-limitations-and-next-steps)
+Getting the text on screen was only part of the problem. When I scrolled, the translation could stay behind or flicker as the same line was detected again. We've been experimenting with how to keep the text in place and make the font size more consistent.
 
 </details>
 
@@ -69,7 +83,11 @@ My first backend task was to save how many URLs a crawler found. Later, I built 
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-BDE3EF?style=for-the-badge&amp;logo=fastapi&amp;logoColor=33284F" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-CDDBFF?style=for-the-badge&amp;logo=postgresql&amp;logoColor=33284F" />
   <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-D5CCFF?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=33284F" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-E5CBFE?style=for-the-badge&amp;logo=docker&amp;logoColor=33284F" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-E5CBFE?style=for-the-badge&amp;logo=docker&amp;logoColor=33284F" /><br />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-FFD1DF?style=for-the-badge&amp;logo=pytorch&amp;logoColor=33284F" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F2CAEB?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=33284F" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-CDDBFF?style=for-the-badge&amp;logo=numpy&amp;logoColor=33284F" />
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-BDE3EF?style=for-the-badge&amp;logo=pandas&amp;logoColor=33284F" />
 </p>
 
 ## 💜 Beyond coding
